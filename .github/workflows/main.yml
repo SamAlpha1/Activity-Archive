@@ -2,7 +2,7 @@ name: Automated Commit
 
 on:
   schedule:
-    - cron: '17 */12 * * *'
+    - cron: '15 * * * *'
   workflow_dispatch:
 
 jobs:
