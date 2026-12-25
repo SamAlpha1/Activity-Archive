@@ -34,16 +34,12 @@ https://github.com/user-attachments/assets/5bddd84f-71f9-42eb-9d43-09985c9acd7d
 
 # بادتون نره مارو حمایت کنید.
 
-خوشحال میشیم اگه دکمه ستاره بالا ⭐ رو بزنین و همچنین مارو توی تویتر و تلگرام دنیال کنین  💗 💕 💞
+خوشحال میشیم اگه دکمه ستاره بالا ⭐ رو بزنین و همچنین مارو توی تویتر دنیال کنین  💗 💕 💞
 
 <div align="center">
     <p>
-        <a href="Https://x.com/0xOneiros">
+        <a href="https://x.com/SamAlpha_">
             <small>🆔 twitter </small>  
-        </a>
-        | 
-        <a href="Https://t.me/xOneiros">
-            <small>🆔 telegram </small>  
         </a>
     </p>
 </div>
